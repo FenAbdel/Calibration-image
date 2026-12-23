@@ -1,1 +1,10 @@
 __pycache__/
+
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/captures/
+data/profiles.json
+data/calibration_db.json
+data/images/*
+!data/images/.gitkeep
